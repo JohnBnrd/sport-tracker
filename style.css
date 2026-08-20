@@ -1,0 +1,73 @@
+h1 {
+    color: #39D353;
+    text-transform: uppercase;
+    text-shadow: 1px 2px #FF6347, 1px 1px 50px #FF6347;
+
+}
+
+body{
+    margin-top: 50px;
+    background-color: #212121;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #F5F5F5;
+    flex-direction: column;
+    text-align: center;
+}
+
+input, select,button {
+    background-color: #232323;
+    color: #F5F5F5;
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+button {
+    background-color: #FF4500;
+    transition: all 0.3s;
+}
+button:hover {
+    background-color: #FF6347;
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 2px 3px 50px #FF4500, 1px 1px 50px #FF6347;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    background-color: #232323;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 100px #FF4500, 0 0 40px #FF4500;
+}
+
+section {
+    text-transform: uppercase;
+    border-radius: 8px;
+    text-shadow:2px 2px #FF4500, 1px 1px 40px #FF6347;
+}
+section h2 {
+    margin-top: 60px;
+    margin-bottom: 40px;
+}
+
+#tracker-box {
+    padding: 100px;
+    padding-bottom: 50px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 0.5px #FF4500, 0 0 10px #FF4500;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+#sessions-ul {
+    list-style: none;
+}
+
+#sessions-ul li {
+    background-color: #2A2A2A;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+    box-shadow: 0px 0px 0.5px #FF4500, 0 0 10px #FF4500;
+}

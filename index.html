@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Sport Tracker</title>
+</head>
+<body>
+    <h1>Sport Tracker</h1>
+    <div id="tracker-box">
+    <form id="sport-form">
+        <label for="type">Session</label>
+        <select name="type" id="type">
+            <option value="running">Running</option>
+            <option value="natation">Natation</option>
+            <option value="musculation">Musculation</option>
+            <option value="BasketBall">BasketBall</option>
+            <option value="bike">Bike</option>
+            <option value="other">Other</option>
+        </select>
+
+        <label for="other">Other activity</label>
+        <input type="text" id="other" name="Session">
+
+        <label for="time">Time</label>
+        <input type="time" id="time" name="duration">
+
+        <label for="date">Date</label>
+        <input type="date" id="date" name="Date">
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <section id="sessions-list">
+        <h2>My Sessions</h2>
+        <ul id="sessions-ul"></ul>
+    </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
