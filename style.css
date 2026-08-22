@@ -20,6 +20,7 @@ input, select,button {
     border: none;
     padding: 8px;
     border-radius: 8px;
+    color-scheme: dark;
 }
 
 button {
@@ -70,4 +71,8 @@ section h2 {
     border-radius: 8px;
     margin-top: 10px;
     box-shadow: 0px 0px 0.5px #FF4500, 0 0 10px #FF4500;
+}
+
+#other {
+    border: solid 1px white;
 }
